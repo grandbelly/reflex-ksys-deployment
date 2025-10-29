@@ -1,0 +1,40 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+*.egg-info/
+dist/
+build/
+
+# Reflex
+.web/
+reflex.db
+*.db
+
+# Logs
+logs/
+*.log
+
+# Database backups
+db/backup/*.dump
+
+# Models
+saved_models/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Docker volumes
+db/migrations/data/
